@@ -2691,5 +2691,19 @@
     "Build": "14393.9615",
     "KBArticle": "KB5134123",
     "KBUrl": "https://support.microsoft.com/help/5134123"
+  },
+  {
+    "Product": "Windows 10",
+    "ServicingOption": [
+      "CBB",
+      "CB",
+      "LTSB"
+    ],
+    "AvailabilityDate": "2026-11-10",
+    "ReleaseType": "Standard",
+    "ReleaseId": "1607",
+    "Build": "14393.9688",
+    "KBArticle": "KB5131291",
+    "KBUrl": "https://support.microsoft.com/help/5131291"
   }
 ]

@@ -1106,5 +1106,17 @@
     "Build": "19044.7811",
     "KBArticle": "KB5134125",
     "KBUrl": "https://support.microsoft.com/help/5134125"
+  },
+  {
+    "Product": "Windows 10",
+    "ServicingOption": [
+      "LTSC"
+    ],
+    "AvailabilityDate": "2026-11-10",
+    "ReleaseType": "Standard",
+    "ReleaseId": "21H2",
+    "Build": "19044.7846",
+    "KBArticle": "KB5131096",
+    "KBUrl": "https://support.microsoft.com/help/5131096"
   }
 ]

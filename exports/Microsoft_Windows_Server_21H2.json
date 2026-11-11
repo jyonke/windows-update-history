@@ -1150,5 +1150,17 @@
     "Build": "20348.5773",
     "KBArticle": "KB5134140",
     "KBUrl": "https://support.microsoft.com/help/5134140"
+  },
+  {
+    "Product": "Windows Server 2022",
+    "ServicingOption": [
+      "LTSC"
+    ],
+    "AvailabilityDate": "2026-11-10",
+    "ReleaseType": "Standard",
+    "ReleaseId": "21H2",
+    "Build": "20348.5870",
+    "KBArticle": "KB5131090",
+    "KBUrl": "https://support.microsoft.com/help/5131090"
   }
 ]
