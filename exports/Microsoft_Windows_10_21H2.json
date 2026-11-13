@@ -1118,5 +1118,17 @@
     "Build": "19044.7846",
     "KBArticle": "KB5131096",
     "KBUrl": "https://support.microsoft.com/help/5131096"
+  },
+  {
+    "Product": "Windows 10",
+    "ServicingOption": [
+      "LTSC"
+    ],
+    "AvailabilityDate": "2026-11-13",
+    "ReleaseType": "Out-of-band",
+    "ReleaseId": "21H2",
+    "Build": "19044.7850",
+    "KBArticle": "KB5136493",
+    "KBUrl": "https://support.microsoft.com/help/5136493"
   }
 ]

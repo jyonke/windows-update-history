@@ -1162,5 +1162,17 @@
     "Build": "20348.5870",
     "KBArticle": "KB5131090",
     "KBUrl": "https://support.microsoft.com/help/5131090"
+  },
+  {
+    "Product": "Windows Server 2022",
+    "ServicingOption": [
+      "LTSC"
+    ],
+    "AvailabilityDate": "2026-11-13",
+    "ReleaseType": "Out-of-band",
+    "ReleaseId": "21H2",
+    "Build": "20348.5873",
+    "KBArticle": "KB5136487",
+    "KBUrl": "https://support.microsoft.com/help/5136487"
   }
 ]
