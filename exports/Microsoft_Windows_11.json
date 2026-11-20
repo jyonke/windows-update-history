@@ -4045,5 +4045,41 @@
     "Build": "28000.3501",
     "KBArticle": "KB5132059",
     "KBUrl": "https://support.microsoft.com/help/5132059"
+  },
+  {
+    "Product": "Windows 11",
+    "ServicingOption": [
+      "General Availability Channel"
+    ],
+    "AvailabilityDate": "2026-11-19",
+    "ReleaseType": "Preview",
+    "ReleaseId": "25H2",
+    "Build": "26200.10075",
+    "KBArticle": "KB5132057",
+    "KBUrl": "https://support.microsoft.com/help/5132057"
+  },
+  {
+    "Product": "Windows 11",
+    "ServicingOption": [
+      "General Availability Channel"
+    ],
+    "AvailabilityDate": "2026-11-19",
+    "ReleaseType": "Preview",
+    "ReleaseId": "26H2",
+    "Build": "26300.10075",
+    "KBArticle": "KB5132057",
+    "KBUrl": "https://support.microsoft.com/help/5132057"
+  },
+  {
+    "Product": "Windows 11",
+    "ServicingOption": [
+      "General Availability Channel"
+    ],
+    "AvailabilityDate": "2026-11-19",
+    "ReleaseType": "Preview",
+    "ReleaseId": "26H1",
+    "Build": "28000.3620",
+    "KBArticle": "KB5132265",
+    "KBUrl": "https://support.microsoft.com/help/5132265"
   }
 ]

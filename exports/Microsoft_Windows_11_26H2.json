@@ -70,5 +70,17 @@
     "Build": "26300.9974",
     "KBArticle": "KB5132061",
     "KBUrl": "https://support.microsoft.com/help/5132061"
+  },
+  {
+    "Product": "Windows 11",
+    "ServicingOption": [
+      "General Availability Channel"
+    ],
+    "AvailabilityDate": "2026-11-19",
+    "ReleaseType": "Preview",
+    "ReleaseId": "26H2",
+    "Build": "26300.10075",
+    "KBArticle": "KB5132057",
+    "KBUrl": "https://support.microsoft.com/help/5132057"
   }
 ]
