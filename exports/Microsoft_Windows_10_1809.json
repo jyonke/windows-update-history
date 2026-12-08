@@ -2213,5 +2213,17 @@
     "Build": "17763.9488",
     "KBArticle": "KB5136490",
     "KBUrl": "https://support.microsoft.com/help/5136490"
+  },
+  {
+    "Product": "Windows 10",
+    "ServicingOption": [
+      "LTSC"
+    ],
+    "AvailabilityDate": "2026-12-08",
+    "ReleaseType": "Standard",
+    "ReleaseId": "1809",
+    "Build": "17763.9623",
+    "KBArticle": "KB5134640",
+    "KBUrl": "https://support.microsoft.com/help/5134640"
   }
 ]

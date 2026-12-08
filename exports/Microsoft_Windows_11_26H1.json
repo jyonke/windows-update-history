@@ -274,5 +274,17 @@
     "Build": "28000.3620",
     "KBArticle": "KB5132265",
     "KBUrl": "https://support.microsoft.com/help/5132265"
+  },
+  {
+    "Product": "Windows 11",
+    "ServicingOption": [
+      "General Availability Channel"
+    ],
+    "AvailabilityDate": "2026-12-08",
+    "ReleaseType": "Standard",
+    "ReleaseId": "26H1",
+    "Build": "28000.3779",
+    "KBArticle": "KB5135564",
+    "KBUrl": "https://support.microsoft.com/help/5135564"
   }
 ]

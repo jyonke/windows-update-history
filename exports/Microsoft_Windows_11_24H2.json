@@ -817,5 +817,18 @@
     "Build": "26100.9974",
     "KBArticle": "KB5132061",
     "KBUrl": "https://support.microsoft.com/help/5132061"
+  },
+  {
+    "Product": "Windows 11",
+    "ServicingOption": [
+      "LTSC",
+      "General Availability Channel"
+    ],
+    "AvailabilityDate": "2026-12-08",
+    "ReleaseType": "Standard",
+    "ReleaseId": "24H2",
+    "Build": "26100.10248",
+    "KBArticle": "KB5135566",
+    "KBUrl": "https://support.microsoft.com/help/5135566"
   }
 ]
