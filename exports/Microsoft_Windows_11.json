@@ -4097,18 +4097,6 @@
   {
     "Product": "Windows 11",
     "ServicingOption": [
-      "General Availability Channel"
-    ],
-    "AvailabilityDate": "2026-12-08",
-    "ReleaseType": "Unknown",
-    "ReleaseId": "23H2",
-    "Build": "22631.7783",
-    "KBArticle": "KB5134650",
-    "KBUrl": "https://support.microsoft.com/help/5134650"
-  },
-  {
-    "Product": "Windows 11",
-    "ServicingOption": [
       "LTSC",
       "General Availability Channel"
     ],
