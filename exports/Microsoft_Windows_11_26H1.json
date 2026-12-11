@@ -286,5 +286,17 @@
     "Build": "28000.3779",
     "KBArticle": "KB5135564",
     "KBUrl": "https://support.microsoft.com/help/5135564"
+  },
+  {
+    "Product": "Windows 11",
+    "ServicingOption": [
+      "General Availability Channel"
+    ],
+    "AvailabilityDate": "2026-12-10",
+    "ReleaseType": "Out-of-band",
+    "ReleaseId": "26H1",
+    "Build": "28000.3782",
+    "KBArticle": "KB5143578",
+    "KBUrl": "https://support.microsoft.com/help/5143578"
   }
 ]

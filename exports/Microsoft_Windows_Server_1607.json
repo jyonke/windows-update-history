@@ -2338,5 +2338,17 @@
     "Build": "14393.9782",
     "KBArticle": "KB5134786",
     "KBUrl": "https://support.microsoft.com/help/5134786"
+  },
+  {
+    "Product": "Windows Server 2016",
+    "ServicingOption": [
+      "LTSB"
+    ],
+    "AvailabilityDate": "2026-12-10",
+    "ReleaseType": "Out-of-band",
+    "ReleaseId": "1607",
+    "Build": "14393.9784",
+    "KBArticle": "KB5143581",
+    "KBUrl": "https://support.microsoft.com/help/5143581"
   }
 ]

@@ -830,5 +830,18 @@
     "Build": "26100.10248",
     "KBArticle": "KB5135566",
     "KBUrl": "https://support.microsoft.com/help/5135566"
+  },
+  {
+    "Product": "Windows 11",
+    "ServicingOption": [
+      "LTSC",
+      "General Availability Channel"
+    ],
+    "AvailabilityDate": "2026-12-10",
+    "ReleaseType": "Out-of-band",
+    "ReleaseId": "24H2",
+    "Build": "26100.10251",
+    "KBArticle": "KB5143579",
+    "KBUrl": "https://support.microsoft.com/help/5143579"
   }
 ]

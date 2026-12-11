@@ -2098,5 +2098,17 @@
     "Build": "17763.9623",
     "KBArticle": "KB5134640",
     "KBUrl": "https://support.microsoft.com/help/5134640"
+  },
+  {
+    "Product": "Windows Server 2019",
+    "ServicingOption": [
+      "LTSC"
+    ],
+    "AvailabilityDate": "2026-12-10",
+    "ReleaseType": "Out-of-band",
+    "ReleaseId": "1809",
+    "Build": "17763.9625",
+    "KBArticle": "KB5143582",
+    "KBUrl": "https://support.microsoft.com/help/5143582"
   }
 ]
